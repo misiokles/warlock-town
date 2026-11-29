@@ -1,32 +1,26 @@
 {
-	"h2wrathmont" :
-	{
+	"h2wrathmont" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Wrathmont",
 			"biography" : "Little to no information is available on the mysterious warlock Wrathmont",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus, Berserk",
 				"tooltip" : "Bonus, Berserk",
 				"name" : "Berserk"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/wrathmont/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/wrathmont/spec-large.png",
 			"large" : "warlock/heroes/wrathmont/wrathmont.png",
 			"small" : "warlock/heroes/wrathmont/wrathmontl.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -43,8 +37,7 @@
 				"min" : 3
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -54,7 +47,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"prayer" : {
@@ -66,4 +59,3 @@
 		}
 	}
 }
-

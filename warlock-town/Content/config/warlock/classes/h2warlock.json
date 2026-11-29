@@ -1,15 +1,41 @@
 {
 	"h2warlock" : {
 		"affinity" : "magic",
-		"animation" : { "battle" : { "female" : "warlock/wbattle", "male" : "warlock/wbattle" } },
+		"animation" : {
+			"battle" : {
+				"female" : "warlock/wbattle",
+				"male" : "warlock/wbattle"
+			}
+		},
 		"commander" : "h2medusa",
 		"defaultTavern" : 5,
 		"faction" : "warlock",
-		"highLevelChance" : { "attack" : 20, "defence" : 20, "knowledge" : 30, "spellpower" : 30 },
-		"lowLevelChance" : { "attack" : 10, "defence" : 10, "knowledge" : 30, "spellpower" : 50 },
-		"mapObject" : { "templates" : { "default" : { "animation" : "warlock/whorse" } } },
+		"highLevelChance" : {
+			"attack" : 20,
+			"defence" : 20,
+			"knowledge" : 30,
+			"spellpower" : 30
+		},
+		"lowLevelChance" : {
+			"attack" : 10,
+			"defence" : 10,
+			"knowledge" : 30,
+			"spellpower" : 50
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "warlock/whorse"
+				}
+			}
+		},
 		"name" : "Warlock",
-		"primarySkills" : { "attack" : 0, "defence" : 0, "knowledge" : 2, "spellpower" : 3 },
+		"primarySkills" : {
+			"attack" : 0,
+			"defence" : 0,
+			"knowledge" : 2,
+			"spellpower" : 3
+		},
 		"secondarySkills" : {
 			"airMagic" : 1,
 			"archery" : 1,
@@ -49,7 +75,7 @@
 			"rampart" : 6,
 			"stronghold" : 6,
 			"tower" : 6,
-			"warlock" :6
+			"warlock" : 6
 		}
 	}
 }

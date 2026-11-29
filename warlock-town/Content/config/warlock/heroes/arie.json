@@ -1,33 +1,27 @@
 {
-	"h2arie" :
-	{
+	"h2arie" : {
 		"class" : "h2warlock",
-        "texts" :
-		{
+		"texts" : {
 			"name" : "Arie",
 			"biography" : "Little is known about Arie, except that he served Alamar and then Archibald respectively.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "+350 Gold per day",
 				"tooltip" : "",
 				"name" : "+350 Gold"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/arie/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/arie/spec-large.png",
 			"large" : "warlock/heroes/arie/arie.png",
 			"small" : "warlock/heroes/arie/ariel.png"
 		},
 
-		"spellbook" :
-		[
-		       "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "estates"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"gold" : {
@@ -68,4 +61,3 @@
 		}
 	}
 }
-

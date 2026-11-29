@@ -5,23 +5,25 @@
 	"contact" : "",
 	"version" : "0.4",
 	"modType" : "Town",
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.7"
 	},
-	"changelog" :
-	{
+	"changelog" : {
 		"0.4" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST."
 		],
-		"0.3"   : [ "Update to vcmi-1.7 format" ],
-		"0.2"   : [ "Update to vcmi-1.5 format" ],
-		"0.1"   : [ "Initial release" ]
-	},		
+		"0.3" : [
+			"Update to vcmi-1.7 format"
+		],
+		"0.2" : [
+			"Update to vcmi-1.5 format"
+		],
+		"0.1" : [
+			"Initial release"
+		]
+	},
 
-
-	"factions" :
-	[
+	"factions" : [
 		"config/warlock/town/buildings.json",
 		"config/warlock/town/faction.json",
 		"config/warlock/town/siege.json",
@@ -29,39 +31,29 @@
 		"config/warlock/town/structures.json",
 		"config/warlock/town/puzzle.json"
 	],
-	"creatures" :
-	[
-
+	"creatures" : [
 		"config/warlock/creatures/h2centaur.json",
 
 		"config/warlock/creatures/h2gargoyle.json",
 
-
 		"config/warlock/creatures/h2griffin.json",
 
-
-		
 		"config/warlock/creatures/h2hydra.json",
-
 
 		"config/warlock/creatures/h2mino.json",
 		"config/warlock/creatures/h2minok.json",
 
 		"config/warlock/creatures/h2medusa.json",
-		
+
 		"config/warlock/creatures/h2gred.json",
 		"config/warlock/creatures/h2redd.json",
 		"config/warlock/creatures/h2blackd.json"
-		
-
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/warlock/classes/h2warlock.json",
 		"config/warlock/classes/h2warlockfem.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/warlock/heroes/agar.json",
 		"config/warlock/heroes/alamar.json",
 		"config/warlock/heroes/arch.json",

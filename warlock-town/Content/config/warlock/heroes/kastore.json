@@ -1,29 +1,23 @@
 {
-	"h2kastore" :
-	{
+	"h2kastore" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Kastore",
 			"biography" : "Kastore fought in both wars in Enroth and presumably stayed there.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus, Armorer",
 				"tooltip" : "",
 				"name" : "Armorer"
 			}
 		},
 
-
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/kastore/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/kastore/spec-large.png",
 			"large" : "warlock/heroes/kastore/kastore.png",
 			"small" : "warlock/heroes/kastore/kastorel.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -51,7 +45,7 @@
 				"skill" : "tactics"
 			}
 		],
-		
+
 		"specialty" : {
 			"secondary" : "armorer"
 		}

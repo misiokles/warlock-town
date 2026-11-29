@@ -1,28 +1,23 @@
 {
-	"h2barok" :
-	{
+	"h2barok" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Barok",
 			"biography" : "Barok is a warlock through and through, sadly, that is complete with a mysterious past. He served Lord Alamar and lost, than goes on to continue this feat under Archibald Ironfist.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus, Chain Lightning",
 				"tooltip" : "Bonus, Chain Lightning",
 				"name" : "Chain Lightning"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/barok/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/barok/spec-large.png",
 			"large" : "warlock/heroes/barok/barok.png",
 			"small" : "warlock/heroes/barok/barokl.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -40,8 +35,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "archery"
@@ -51,7 +45,7 @@
 				"skill" : "luck"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {

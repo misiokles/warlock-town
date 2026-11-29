@@ -1,28 +1,22 @@
 {
-	"h2vesper" :
-	{
+	"h2vesper" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Vesper",
 			"biography" : "Little is known about Vesper.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus, Hydras",
 				"tooltip" : "Bonus, Hydras",
 				"name" : "Bonus, Hydras"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "warlock/heroes/vesper/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/vesper/spec-large.png",
 			"large" : "warlock/heroes/vesper/vesper.png",
 			"small" : "warlock/heroes/vesper/vesperl.png"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -40,8 +34,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -51,10 +44,9 @@
 				"skill" : "scouting"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h2hydra"
 		}
 	}
 }
-

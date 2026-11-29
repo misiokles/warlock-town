@@ -1,27 +1,20 @@
 {
-	"warlock" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"warlock" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
 					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -31,12 +24,10 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -46,12 +37,10 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild4" : 
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -61,12 +50,10 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 5",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -76,128 +63,114 @@
 						"gold" : 1000
 					}
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
 					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
 					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					}
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					}
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day."
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					}
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ]
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"marketplace"
+						]
+					]
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					}
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
 					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "The Merchants Tent provides you with an additional +1 crystal each day.",
 					"name" : "Merchants Tent",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce" : 
-					{
+					"produce" : {
 						"crystal" : 1
 					}
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Ballista.",
 					"name" : "Blacksmith",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
 					"warMachine" : "ballista"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "The waterfall increases weekly production of centaurs by 8 per week.",
 					"name" : "Waterfall",
 					"upgrades" : "dwellingLvl1",
@@ -205,87 +178,91 @@
 						"gold" : 1000
 					}
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships."
 				},
-				"special1" :
-				{
+				"special1" : {
 					"description" : "Increases the creature growth of each dwelling by 2 per week.",
 					"name" : "Well",
 					"cost" : {
 						"gold" : 500
 					},
-					"requires" : [ "resourceSilo" ]
+					"requires" : [
+						"resourceSilo"
+					]
 				},
-				"statue" :
-				{
+				"statue" : {
 					"description" : "The Statue earns your kingdom 250 gold per day.",
-					"produce" : { "gold" : 250 },
+					"produce" : {
+						"gold" : 250
+					},
 					"name" : "Statue",
-						"cost" : {
+					"cost" : {
 						"ore" : 5,
 						"gold" : 1250
 					},
-					"requires" : [ "mageGuild1" ],
+					"requires" : [
+						"mageGuild1"
+					],
 					"id" : 21
 				},
-				"grail" :
-				{
+				"grail" : {
 					"description" : "Summon Stone increases weekly creature generation by 50 percent, adds 5000 gold per day (undetermined).",
 					"name" : "Summon Stone"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "Generates 8 Centaurs per week.",
 					"name" : "Cave",
 					"cost" : {
 						"gold" : 800
 					}
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "Generates 6 Gargoyles per week.",
 					"name" : "Crypt",
 					"cost" : {
 						"gold" : 1500,
 						"ore" : 10
 					},
-					"requires" : [ "dwellingLvl1" ]
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "Generates 4 Griffins per week.",
 					"name" : "Nest",
 					"cost" : {
 						"gold" : 2000
 					},
-					"requires" : [ "dwellingLvl2" ]
+					"requires" : [
+						"dwellingLvl2"
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "Generates 3 Minotaurs per week.",
 					"name" : "Maze",
 					"cost" : {
 						"gold" : 3000,
 						"gems" : 10
-						},
-					"requires" : [ "dwellingLvl3" ]
+					},
+					"requires" : [
+						"dwellingLvl3"
+					]
 				},
-								
-				"dwellingLvl5" :
-				{
+
+				"dwellingLvl5" : {
 					"description" : "Generates 2 Hydras per week.",
 					"name" : "Swamp",
 					"cost" : {
 						"gold" : 4000,
 						"sulfur" : 10
-						},
-					"requires" : [ "dwellingLvl3" ]
+					},
+					"requires" : [
+						"dwellingLvl3"
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "Generates 3 Medusas per week.",
 					"name" : "Lair",
 					"cost" : {
@@ -295,21 +272,29 @@
 						"sulfur" : 5,
 						"gems" : 5
 					},
-					"requires" : [ "dwellingLvl4" ]
+					"requires" : [
+						"dwellingLvl4"
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "Generates 1 Green Dragon Per week.",
 					"name" : "Green Tower",
 					"cost" : {
 						"gold" : 15000,
-	     				"ore" : 30,
+						"ore" : 30,
 						"sulfur" : 20
 					},
-					"requires" : [ "allOf", [ "dwellingLvl4" ], [ "dwellingLvl5" ] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "Upg. Generates 3 Minotaur Kings per week.",
 					"name" : "Upg. Maze",
 					"cost" : {
@@ -321,8 +306,7 @@
 					},
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "Upg. Generates 1 Red Dragon per week.",
 					"name" : "Red Tower",
 					"cost" : {
@@ -332,8 +316,7 @@
 					},
 					"upgrades" : "dwellingLvl7"
 				},
-				"dwellingUpLvl8" :
-				{
+				"dwellingUpLvl8" : {
 					"description" : "Upg. Generates 1 Black Dragon per week.",
 					"name" : "Black Tower",
 					"cost" : {
@@ -342,9 +325,8 @@
 						"sulfur" : 10
 					},
 					"upgrades" : "dwellingUpLvl7"
-				}				
+				}
 			}
 		}
 	}
 }
-

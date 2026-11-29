@@ -1,34 +1,27 @@
 {
-	"h2martine" :
-	{
+	"h2martine" : {
 		"class" : "h2warlockfem",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Martine",
 			"biography" : "Martine was the leader of some troublesome pirates that pillaged the coast of Lord Alberon's Kingdom for years until Knight Gallavant discovered her hideout during an expedition trip and eliminated her.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Sorcery",
 				"tooltip" : "",
 				"name" : "Sorcery"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "warlock/heroes/martine/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/martine/spec-large.png",
 			"large" : "warlock/heroes/martine/martine.png",
 			"small" : "warlock/heroes/martine/martinel.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"disguise"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -46,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,10 +49,9 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"secondary" : "sorcery"
 		}
 	}
 }
-

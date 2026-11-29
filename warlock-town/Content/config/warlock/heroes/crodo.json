@@ -1,33 +1,27 @@
 {
-	"h2crodo" :
-	{
+	"h2crodo" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "Crodo",
 			"biography" : "While under the service of Alamar, his choice of habitation was a swirling red Maelstrom.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus, Stone Skin",
 				"tooltip" : "Bonus, Stone Skin",
 				"name" : "Stone Skin"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/crodo/spec-small.png",
 			"specialtyLarge" : "warlock/heroes/crodo/spec-large.png",
 			"large" : "warlock/heroes/crodo/crodo.png",
 			"small" : "warlock/heroes/crodo/crodol.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {
