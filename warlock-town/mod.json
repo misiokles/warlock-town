@@ -3,7 +3,7 @@
 	"description" : "Warlock Town from Homm2",
 	"author" : "Acidchalk",
 	"contact" : "",
-	"version" : "0.3",
+	"version" : "0.4",
 	"modType" : "Town",
 	"compatibility" :
 	{
@@ -11,6 +11,9 @@
 	},
 	"changelog" :
 	{
+		"0.4" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST."
+		],
 		"0.3"   : [ "Update to vcmi-1.7 format" ],
 		"0.2"   : [ "Update to vcmi-1.5 format" ],
 		"0.1"   : [ "Initial release" ]
